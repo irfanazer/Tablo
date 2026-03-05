@@ -195,13 +195,13 @@ void _searchRestaurants(String query) {
   Widget build(BuildContext context) {
     return WillPopScope(
   onWillPop: () async {
-    // Navigate to AuthPage and remove all previous pages
+   
     Navigator.pushAndRemoveUntil(
       context,
-      MaterialPageRoute(builder: (_) => const AuthPage()), // <-- your Auth page class
+      MaterialPageRoute(builder: (_) => const AuthPage()), 
       (route) => false,
     );
-    return false; // Prevent default back behavior
+    return false;
   },
   child:
 

@@ -2,8 +2,6 @@ import 'package:flutter/material.dart';
 import 'homepage.dart';
 import 'usersession.dart';
 
-
-
 class OtpPage extends StatefulWidget {
   const OtpPage({super.key});
 

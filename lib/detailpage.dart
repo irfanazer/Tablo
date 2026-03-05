@@ -757,10 +757,10 @@ Widget _infoRow(IconData icon, String left, String right) {
           );
         }
 Widget _reserveNowButton() {
-  // Button enabled only if required fields are filled
+ 
   final isFormComplete = fullNameController.text.isNotEmpty &&
       phoneController.text.isNotEmpty &&
-      emailController.text.isNotEmpty; // remove this if email optional
+      emailController.text.isNotEmpty;
 
   return Padding(
     padding: const EdgeInsets.fromLTRB(16, 0, 16, 24),
@@ -841,7 +841,7 @@ Widget _reserveNowButton() {
                                 if (emailController.text.isNotEmpty)
                                   _infoRow(Icons.email, emailController.text, ''),
                                 const SizedBox(height: 20),
-                                // You saved info
+                               
                                 Container(
                                   width: double.infinity,
                                   padding: const EdgeInsets.symmetric(vertical: 12),
@@ -865,7 +865,7 @@ Widget _reserveNowButton() {
                                   ),
                                 ),
                                 const SizedBox(height: 12),
-                                // Back / Done button
+                             
                                 SizedBox(
                                   width: double.infinity,
                                   child: ElevatedButton(
@@ -888,7 +888,7 @@ Widget _reserveNowButton() {
                               ],
                             ),
                           ),
-                          // Confetti on top
+                          
                           ConfettiWidget(
                             confettiController: _confettiController!,
                             blastDirectionality: BlastDirectionality.explosive,
