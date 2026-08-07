@@ -127,7 +127,7 @@ Tablo is a Flutter-based restaurent table booking app where users can browse, bo
 ## Service Details
 
 <p align="center">
-<img src="assets/image/services.jpeg" width="250">
+<img src="assets/image/notification.jpeg" width="250">
 </p>
 
 ---
@@ -135,23 +135,7 @@ Tablo is a Flutter-based restaurent table booking app where users can browse, bo
 ## Cart
 
 <p align="center">
-<img src="assets/image/cart.jpeg" width="250">
-</p>
-
----
-
-## Payment
-
-<p align="center">
-<img src="assets/image/payment.jpeg" width="250">
-</p>
-
----
-
-## Booking History
-
-<p align="center">
-<img src="assets/image/booking.jpeg" width="250">
+<img src="assets/image/history.jpeg" width="250">
 </p>
 
 ---
