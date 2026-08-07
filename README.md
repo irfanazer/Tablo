@@ -59,16 +59,6 @@ Tablo is a Flutter-based restaurent table booking app where users can browse, bo
 
 ---
 
-### 📅 Booking
-
-- Select Date & Time
-- Booking Confirmation
-- Booking History
-- Cancel Booking
-- Booking Status
-
----
-
 ### 💳 Payment
 
 - Razorpay Integration
