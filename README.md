@@ -1,7 +1,7 @@
 # 🏠 Tablo
 
 <p align="center">
-  <img src="assets/homeassets/readyfix.png" width="180" alt="ReadyFix Logo"/>
+  <img src="assets/logo.png" width="180" alt="Tablo Logo"/>
 </p>
 
 <h3 align="center">
